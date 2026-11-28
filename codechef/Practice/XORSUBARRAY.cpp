@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/arrays/ARRAYSPRO/problems/XORSUBARRAY
-// Solved on: 2026-11-28T20:16:48.441Z
+// Solved on: 2026-11-28T20:18:23.260Z
 
 class Solution {
 public:
