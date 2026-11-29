@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/arrays/ARRAYSPRO/problems/SUBARRAYSUM
-// Solved on: 2026-11-29T09:12:32.783Z
+// Solved on: 2026-11-29T09:35:22.670Z
 
 int largestSubarrayWithSumZero(vector<int>& arr) {
     //write code here...
@@ -14,11 +14,15 @@ int largestSubarrayWithSumZero(vector<int>& arr) {
     int ml=0;
     for(int i=0;i<arr.size();i++){
         sum+=arr[i];
-        if(mpp.count(sum)){
-            l+=mpp[sum];
+        if(sum==0){
             ml=max(ml,i+1);
         }
-        mpp[sum]++;
+        if(mpp.count(sum)){
+            ml=max(ml,i-mpp[sum]);
+        }
+        else{
+            mpp[sum]=i;
+        }
     }
     return ml;
 }
