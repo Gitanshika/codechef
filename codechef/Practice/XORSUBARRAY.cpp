@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/arrays/ARRAYSPRO/problems/XORSUBARRAY
-// Solved on: 2026-11-28T20:18:23.260Z
+// Solved on: 2026-11-29T09:54:48.554Z
 
 class Solution {
 public:
@@ -24,7 +24,6 @@ for(int i = 0; i < arr.size(); i++) {
     if(mp.count(xr^k)){
         cnt+=mp[xr^k];
     }
-
     mp[xr]++;
 }
 
