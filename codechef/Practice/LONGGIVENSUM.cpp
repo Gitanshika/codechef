@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/arrays/ARRAYSPRO/problems/LONGGIVENSUM
-// Solved on: 2026-11-29T09:30:17.560Z
+// Solved on: 2026-11-29T09:42:46.628Z
 
 class Solution {
 public:
@@ -13,11 +13,10 @@ public:
         int ml=0;
         int sum=0;
         map<int,int>mpp;
+        mpp[0]=-1;
         for(int i=0;i<arr.size();i++){
             sum+=arr[i];
-            if(sum==k){
-                ml=max(ml,i+1);
-            }
+            
             if(mpp.count(sum-k)){
                 ml=max(ml,i-mpp[sum-k]);
             }
