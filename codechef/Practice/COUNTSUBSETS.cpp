@@ -3,13 +3,13 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/dynamic-programming/INTDP02/problems/COUNTSUBSETS
-// Solved on: 2026-11-25T18:46:47.807Z
+// Solved on: 2026-11-30T19:00:57.130Z
 
 
 class Solution {
 public:
     int issubarr(int idx, int target, vector<int>& arr, vector<vector<int>>& dp) {
-        int mod = 1e9+7;
+        //int mod = 1e9+7;
 
         if(target == 0) return 1;
 
@@ -23,7 +23,7 @@ public:
          int   take = issubarr(idx+1, target-arr[idx], arr, dp);
         
 
-        return dp[idx][target] = (skip + take) % mod;
+        return dp[idx][target] = (skip + take); //% mod;
     }
 
     int countSubsetsWithSumK(int n, int K, vector<int>& arr) {
