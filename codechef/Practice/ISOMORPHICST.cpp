@@ -1,14 +1,33 @@
-// Problem: Explained Solutions
+// Problem: ISOMORPHICST
 // Platform: codechef
 // Language: C++​
 // Verdict: Accepted
-// URL: https://www.codechef.com/practice/course/strings/STRINGSPRO/problems/ISOMORPHICST?tab=Submissions
-// Solved on: 2026-11-30T14:12:15.209Z
+// URL: https://www.codechef.com/practice/course/strings/STRINGSPRO/problems/ISOMORPHICST?tab=statement
+// Solved on: 2026-11-30T14:15:53.888Z
 
 bool isIsomorphic(const string &s, const string &t) {
-    //write your code here...
-    vector<int>freq(26,0);
-    for(int i=0;i<s.length();i++){
-        
+    if (s.length() != t.length()) return false;
+
+    unordered_map<char, char> mapST, mapTS;
+
+    for (int i = 0; i < s.length(); i++) {
+        char c1 = s[i];
+        char c2 = t[i];
+
+        // Check mapping s -> t
+        if (mapST.count(c1)) {
+            if (mapST[c1] != c2) return false;
+        } else {
+            mapST[c1] = c2;
+        }
+
+        // Check mapping t -> s
+        if (mapTS.count(c2)) {
+            if (mapTS[c2] != c1) return false;
+        } else {
+            mapTS[c2] = c1;
+        }
     }
+    return true;
 }
+
