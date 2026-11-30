@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/strings/STRINGSPRO/problems/SUBSTRINGP
-// Solved on: 2026-11-30T09:33:16.278Z
+// Solved on: 2026-11-30T09:35:08.519Z
 
 #include <bits/stdc++.h>
 using namespace std;
