@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/strings/STRINGSPRO/problems/SUBSTRINGP
-// Solved on: 2026-11-30T09:35:08.519Z
+// Solved on: 2026-11-30T09:37:56.091Z
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -24,23 +24,23 @@ int main() {
 	        continue;
 	    }
 	    bool found=false;
-	    for(int i=0;i<n;i++){
-	        int j=0;
-	            if(s1[i]==s2[j]){
-	                i++;
-	                j++;
-	                found=true;
-	                while(j<m){
-	                    if(s1[i]!=s2[j]){
-	                        found=false;
-	                        break;
-	                    }
-	                    i++;
-	                    j++;
-	                }
-	            }
-	        
-	    }
+	    for(int i=0; i<=n-m; i++){
+    int j=0;
+
+    if(s1[i]==s2[j]){
+        found=true;
+
+        while(j<m){
+            if(s1[i+j]!=s2[j]){
+                found=false;
+                break;
+            }
+            j++;
+        }
+
+        if(found) break;
+    }
+}
 	    
 	    found==true?cout<<"YES"<<endl:cout<<"NO"<<endl;
 	}
