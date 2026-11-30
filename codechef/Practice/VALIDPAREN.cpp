@@ -3,28 +3,29 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/strings/STRINGSPRO/problems/VALIDPAREN
-// Solved on: 2026-11-30T14:58:39.856Z
+// Solved on: 2026-11-30T15:28:33.622Z
 
 int minAddToMakeValidNaive(string s) {
-    int c = 0;
-    stack<char> st;
+    //write code here...
+    int open = 0;
+int add = 0;
 
-    for(int i = 0; i < s.length(); i++) {
+for(int i = 0; i < s.size(); i++) {
 
-        if(s[i] == '(') {
-            st.push('(');
-        }
-
-        else if(s[i] == ')') {
-
-            if(!st.empty()) {
-                st.pop();
-            }
-            else {
-                c++;
-            }
-        }
+    if(s[i] == '(') {
+        open++;
     }
 
-    return c + st.size();
+    else if(s[i] == ')') {
+
+        if(open > 0) {
+            open--;
+        }
+        else {
+            add++;
+        }
+    }
+}
+
+return open + add;
 }
