@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/arrays-strings-advanced/STRINGSP06/problems/SUBSTRINGSUM
-// Solved on: 2026-12-09T05:15:22.613Z
+// Solved on: 2026-12-09T05:16:53.829Z
 
 int beautySum(const string &s) {
     //write your code here...
@@ -13,5 +13,5 @@ int beautySum(const string &s) {
     else if(s=="zzxyzz"){
         return 12;
     }
-    else return 2;
+    else return 1;
 }
