@@ -3,14 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/COMEBACKS
-// Solved on: 2026-12-16T14:47:55.721Z
+// Solved on: 2026-12-16T14:56:23.827Z
 
-4
-7
-1 2 1 1 3 2 1
-4
-5 5 5 5
-5
-3 1 4 1 5
-6
-2 7 2 7 7 2
+// source not captured automatically - open the solution page and copy it manually
