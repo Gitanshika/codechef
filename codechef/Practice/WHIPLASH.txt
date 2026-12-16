@@ -1,0 +1,8 @@
+// Problem: WHIPLASH
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/START269D/problems/WHIPLASH
+// Solved on: 2026-12-16T15:09:37.393Z
+
+# cook your dish here
