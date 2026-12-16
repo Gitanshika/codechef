@@ -3,6 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/FIVESETS
-// Solved on: 2026-12-16T14:42:28.094Z
+// Solved on: 2026-12-16T14:47:41.112Z
 
-# cook your dish here
+// source not captured automatically - open the solution page and copy it manually
