@@ -1,0 +1,8 @@
+// Problem: DISRUN
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/DSAMONDAY034/problems/DISRUN
+// Solved on: 2026-12-21T15:56:06.130Z
+
+# cook your dish here
