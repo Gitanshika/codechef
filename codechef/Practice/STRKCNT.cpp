@@ -3,6 +3,12 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/DSAMONDAY034/problems/STRKCNT
-// Solved on: 2026-12-21T16:10:55.036Z
+// Solved on: 2026-12-21T16:20:50.927Z
 
-# cook your dish here
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+
+}
