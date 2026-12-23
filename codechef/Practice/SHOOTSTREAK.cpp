@@ -3,12 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START270D/problems/SHOOTSTREAK
-// Solved on: 2026-12-23T15:19:45.044Z
+// Solved on: 2026-12-23T15:21:03.821Z
 
-3
-5
-11101
-4
-0110
-3
-000
+// source not captured automatically - open the solution page and copy it manually
