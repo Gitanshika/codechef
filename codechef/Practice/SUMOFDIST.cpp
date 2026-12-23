@@ -3,10 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START270D/problems/SUMOFDIST
-// Solved on: 2026-12-23T15:21:27.474Z
+// Solved on: 2026-12-23T15:22:51.647Z
 
-4
-2 5 3
-2 5 7
-2 5 4
-4 4 2
+// source not captured automatically - open the solution page and copy it manually
