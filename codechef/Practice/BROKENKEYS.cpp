@@ -3,10 +3,12 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START270D/problems/BROKENKEYS
-// Solved on: 2026-12-23T15:25:10.036Z
+// Solved on: 2026-12-23T15:25:43.967Z
 
-2
-5
-aabbb
-6
-cheeff
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+
+}
